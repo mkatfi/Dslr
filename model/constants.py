@@ -1,4 +1,10 @@
-DATASET_FILENAME = "dataset_train.csv"
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).parent.parent
+
+DATASET_FILENAME = ROOT_DIR / "datasets" / "dataset_train.csv"
+
+# DATASET_FILENAME = "datasets/dataset_train.csv"
 INDEX_COLUMN = "Index"
 
 FULL_COUNT_KEY = "full_count"

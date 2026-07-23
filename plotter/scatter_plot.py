@@ -1,6 +1,6 @@
 import pandas as pd
 import matplotlib.pyplot as plt
-from constants import DATASET_FILENAME
+from model.constants import DATASET_FILENAME
 
 
 def show_scatter_plot():
@@ -30,7 +30,9 @@ def show_scatter_plot():
     ax.legend()
 
     plt.tight_layout()
-    plt.show()
+    # plt.show()
+    plt.savefig("scatter_plot.png")
+    plt.close()
 
 
 if __name__ == "__main__":

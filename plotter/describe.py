@@ -1,7 +1,7 @@
 import sys
 import pandas as pd
 from math import sqrt
-from constants import (
+from model.constants import (
     INDEX_COLUMN,
     FULL_COUNT_KEY,
     COUNT_KEY,

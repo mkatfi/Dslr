@@ -1,6 +1,6 @@
 import pandas as pd
 import matplotlib.pyplot as plt
-from constants import DATASET_FILENAME
+from model.constants import DATASET_FILENAME
 
 
 def show_pair_plot():
@@ -60,7 +60,9 @@ def show_pair_plot():
     fig.legend(handles=handles, loc="upper right", fontsize=7)
     fig.suptitle("Pair Plot — Hogwarts Houses", fontsize=12)
     plt.tight_layout(rect=(0, 0, 0.95, 0.97))
-    plt.show()
+    # plt.show()
+    plt.savefig("pair_plot.png")
+    plt.close()
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 from math import ceil
-from constants import DATASET_FILENAME, Q1_KEY, Q3_KEY, MIN_KEY, MAX_KEY, COUNT_KEY
+from model.constants import DATASET_FILENAME, Q1_KEY, Q3_KEY, MIN_KEY, MAX_KEY, COUNT_KEY
 from describe import get_full_columns_description_map
 
 
@@ -66,7 +66,9 @@ def show_courses_histograms_by_house():
 
     fig.suptitle("Score distributions by Hogwarts House", fontsize=14)
     plt.tight_layout(h_pad=3.5, w_pad=2.0, rect=(0, 0, 1, 0.97))
-    plt.show()
+    # plt.show()
+    plt.savefig("histogram.png")
+    plt.close()
 
 
 if __name__ == "__main__":
