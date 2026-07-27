@@ -402,3 +402,13 @@ Ismail Elhassouni
 
 Project: DSLR - Data Science x Logistic Regression
 
+* (×_×)  = not seeing / eyes closed
+* (._.)  = quiet / no expression
+* (-_-)  = not talking
+* (0_0)  = surprised / looking
+* (=_=)  = tired / ignoring
+* (¬_¬)  = not interested
+* (•_•)  = neutral face
+* (0-0)  = not listening
+* (0&0)  = not talking
+* (0.0)  = not seeing
