@@ -14,8 +14,17 @@ plot:
 train:
 	PYTHONPATH=. $(PYTHON) model/logreg_train.py datasets/dataset_train.csv
 
+trainsgd:
+	PYTHONPATH=. $(PYTHON) model/logreg_train.py   datasets/dataset_train.csv --optimizer sgd
+
+trainminibatch:
+	PYTHONPATH=. $(PYTHON) model/logreg_train.py  datasets/dataset_train.csv --optimizer minibatch
+
 predict:
-	PYTHONPATH=. $(PYTHON) model/logreg_predict.py datasets/dataset_test.csv > houses.csv
+	PYTHONPATH=. $(PYTHON) model/logreg_predict.py datasets/dataset_test.csv
+	
+# eval:
+# 	PYTHONPATH=. $(PYTHON) evaluate.py  
 
 
 clean:
