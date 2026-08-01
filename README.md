@@ -141,7 +141,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## 4. or just write this 
+## |2 & 3| (¬_¬) just make this for Create virtual environment && Install dependencies 
 ```
 make build
 ``` 
