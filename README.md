@@ -141,13 +141,13 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-----
-# (×_×)  (0_0)  (x_x)
-
 ## 4. or just write this 
 ```
 make build
 ``` 
+----
+# (×_×)  (0_0)  (x_x)
+
 
 # 🚀 Usage (¬_¬)
 
